@@ -42,7 +42,7 @@ Passionate about:
 - Designed user-friendly web interface for farmers.  
 **Tech:** Python, TensorFlow, Flask, HTML, CSS, JS  
 🔗 *GitHub Link*  
-*(Add your repo link here)*
+*(https://github.com/SanikaPatil2004/Agrigaurd)*
 
 ---
 
@@ -51,7 +51,7 @@ Passionate about:
 - Supports 50+ farmer records with complete CRUD operations.  
 **Tech:** PHP, MySQL, JS, HTML, CSS  
 🔗 *GitHub Link*  
-*(Add your repo link here)*
+*(https://github.com/SanikaPatil2004/DairyTrack)*
 
 ---
 
@@ -80,14 +80,6 @@ CGPA: **9.13 / 10** (2022–2026)
 🔗 LinkedIn: *https://www.linkedin.com/in/sanika-patil-4223a9257*  
 🔗 GitHub: *https://github.com/SanikaPatil2004*  
 
----
-
-## 📊 GitHub Analytics  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SanikaPatil2004&show_icons=true&theme=default" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanikaPatil2004&layout=compact" height="170" />
-</p>
 
 ---
 
@@ -99,7 +91,7 @@ CGPA: **9.13 / 10** (2022–2026)
 
 ---
 
-## 🏆 Goals for 2025  
+## 🏆 Goals  
 - Contribute to open-source  
 - Build 3 production-ready MERN apps  
 - Improve CP ratings  
